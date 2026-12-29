@@ -1,0 +1,56 @@
+services:
+  app:
+    build: .
+    container_name: bolao_app
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: "no"
+
+  mariadb:
+    image: mariadb:11
+    container_name: bolao_mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: bolaocopa
+      MARIADB_USER: bolao
+      MARIADB_PASSWORD: bolao123
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging:
+      driver: "none"
+
+  mongodb:
+    image: mongo:7
+    container_name: bolao_mongodb
+    ports:
+      - "27017:27017"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging:
+      driver: "none"
+
+  redis:
+    image: redis:7
+    container_name: bolao_redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging:
+      driver: "none"

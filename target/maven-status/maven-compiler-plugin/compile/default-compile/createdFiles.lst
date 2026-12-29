@@ -1,0 +1,14 @@
+com\mycompany\repository\PartidaRepository.class
+com\mycompany\model\Partida.class
+com\mycompany\repository\RankingRepository.class
+com\mycompany\repository\FeedRepository.class
+com\mycompany\repository\PalpiteRepository.class
+com\mycompany\service\BolaoService.class
+com\mycompany\model\Usuario.class
+com\mycompany\config\MongoConfig.class
+com\mycompany\repository\UsuarioRepository.class
+com\mycompany\model\Selecao.class
+com\mycompany\config\HibernateUtil.class
+com\mycompany\Main.class
+com\mycompany\model\Palpite.class
+com\mycompany\config\RedisConfig.class

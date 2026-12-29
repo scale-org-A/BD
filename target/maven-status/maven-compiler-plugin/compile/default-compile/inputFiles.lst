@@ -1,0 +1,14 @@
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\config\HibernateUtil.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\config\MongoConfig.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\config\RedisConfig.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\Main.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\model\Palpite.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\model\Partida.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\model\Selecao.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\model\Usuario.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\repository\FeedRepository.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\repository\PalpiteRepository.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\repository\PartidaRepository.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\repository\RankingRepository.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\repository\UsuarioRepository.java
+C:\Users\MatTz\Documents\NetBeansProjects\BolaoDaCopaMundo\src\main\java\com\mycompany\service\BolaoService.java

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Conexão com o MariaDB -->
+        <property name="hibernate.connection.driver_class">
+            org.mariadb.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mariadb://mariadb:3306/bolaocopa
+        </property>
+
+        <property name="hibernate.connection.username">
+            bolao
+        </property>
+
+        <property name="hibernate.connection.password">
+            bolao123
+        </property>
+
+        <!-- Dialeto -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MariaDBDialect
+        </property>
+
+        <!-- Atualiza as tabelas automaticamente -->
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <!-- Exibe SQL no console -->
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <property name="hibernate.format_sql">
+            true
+        </property>
+
+        <property name="hibernate.highlight_sql">
+            true
+        </property>
+
+        <mapping class="com.mycompany.model.Usuario"/>
+        <mapping class="com.mycompany.model.Selecao"/>
+        <mapping class="com.mycompany.model.Partida"/>
+        <mapping class="com.mycompany.model.Palpite"/>
+
+    </session-factory>
+</hibernate-configuration>

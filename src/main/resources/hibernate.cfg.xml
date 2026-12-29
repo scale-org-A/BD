@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">
+            org.mariadb.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mariadb://mariadb:3306/bolaocopa
+        </property>
+
+        <property name="hibernate.connection.username">
+            bolao
+        </property>
+
+        <property name="hibernate.connection.password">
+            bolao123
+        </property>
+
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <property name="hibernate.show_sql">
+            false
+        </property>
+
+        <property name="hibernate.format_sql">
+            false
+        </property>
+
+        <property name="hibernate.highlight_sql">
+            false
+        </property>
+
+        <mapping class="com.mycompany.model.Usuario"/>
+        <mapping class="com.mycompany.model.Selecao"/>
+        <mapping class="com.mycompany.model.Partida"/>
+        <mapping class="com.mycompany.model.Palpite"/>
+
+    </session-factory>
+</hibernate-configuration>
